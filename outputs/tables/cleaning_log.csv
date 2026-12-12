@@ -1,0 +1,8 @@
+step,rows_before,rows_after,rows_affected,reason
+type_standardisation,1067371,1067371,0,Standardised names and parsed dates/numerics; no intentional row removal.
+exact_duplicates,1067371,1033036,34335,Removed exact duplicate rows.
+required_keys_and_date,1033036,1033036,0,"Removed rows missing invoice, stock code or valid invoice timestamp."
+cancellation_separation,1033036,1013932,19104,Separated cancellation invoices; preserved separately for audit.
+return_and_zero_quantity_separation,1013932,1010539,3393,Separated negative-quantity returns and zero-quantity lines from sales.
+positive_unit_price,1010539,1007913,2626,Removed non-positive unit prices from positive sales lines.
+numeric_completeness,1007913,1007913,0,Removed rows with missing/non-numeric quantity or unit price.

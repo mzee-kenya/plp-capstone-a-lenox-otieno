@@ -1,0 +1,7 @@
+KPI,Value,Definition
+Positive sales revenue (£),20476260.448,"Sum of quantity × unit price for positive-quantity, positive-price, non-cancellation lines."
+Orders,40077.0,Distinct invoice identifiers among included positive sales lines.
+Identified customers,5878.0,Distinct non-null pseudonymous customer keys represented in included sales lines.
+Units sold,11205148.0,Sum of positive quantities among included sales lines.
+Average order value (£),510.92298445492423,Positive sales revenue divided by distinct included invoices.
+Revenue per identified customer (£),3483.542097312011,Positive sales revenue divided by distinct identified customers; excludes anonymous lines from denominator.

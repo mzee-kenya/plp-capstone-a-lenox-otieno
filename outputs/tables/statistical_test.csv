@@ -1,0 +1,2 @@
+test,uk_n,nonuk_n,uk_median_gbp,nonuk_median_gbp,u_statistic,p_value,rank_biserial_effect,decision_at_0_05
+"Mann–Whitney U, two-sided",36535,3542,296.1,450.5,46075226.0,1.2627134124976698e-176,0.2879019422215048,Reject H0
